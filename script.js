@@ -42,8 +42,8 @@ window.addEventListener("load", function(){
         context.beginPath();
         context.rect(0, 0, canvas.width, canvas.height);
         const grd = context.createLinearGradient(0, 0, canvas.width, canvas.height);
-        grd.addColorStop(0, "#1ede70");
-        grd.addColorStop(0, "#00a747");
+        grd.addColorStop(0, "red");
+        grd.addColorStop(1, "blue");
         context.fillStyle = grd;
         context.fill();
 
